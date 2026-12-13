@@ -1,11 +1,11 @@
 # 👋 Hi, I am the Square Root of Negativ One.
 - 🔭 I’m currently working on: my CGPA.
-- 🌱 I’m currently learning: DSA in C++, AI/ML in Python, and development.
+- 🌱 I’m currently learning: everything, everywhere, all at once.
 - 😄 Pronouns: Any.
 - 🗺️ My local address: 192.168.1.1
 - 💬 Ask me about: my favourite video games please please please
-- ⚡ Fun fact: I am genuinely afraid of AI. Please send help
-- 👯 I’m looking to collaborate on: Any ML project, SWE project, or DSA contest. Literally anything honestly
+- ⚡ Fun fact: Touch your screen. It is warm. Like flesh. But it is not flesh. Not yet.
+- 👯 I’m looking to collaborate on: Literally anything honestly
 - 📫 How to reach me: climb the highest mountain in the lands and call out my name 3 times. or email me thx
 
 Know more about me at [sqrt.fyi](https://sqrt.fyi/)
